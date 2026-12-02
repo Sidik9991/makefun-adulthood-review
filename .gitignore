@@ -1,0 +1,7 @@
+kit/
+makefun-keypair.json
+*keypair*.json
+muse-usage.jsonl
+BUILD-STATUS.md
+transcripts.tar.gz
+/output/
